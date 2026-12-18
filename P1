@@ -1,0 +1,13 @@
+gitcaster/
+├── README.md
+├── LICENSE
+├── pyproject.toml
+├── .github/workflows/ci.yml
+├── src/gitcaster/
+│   ├── __init__.py
+│   ├── cli.py          # typer commands
+│   ├── analyzer.py     # reads commits, builds stats
+│   ├── scoring.py      # churn/risk/bus-factor formulas
+│   └── report.py       # terminal, markdown, html output
+└── tests/
+    └── test_scoring.py
